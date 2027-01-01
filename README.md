@@ -4,7 +4,7 @@
 
 Data Scientist III at Verizon, building production AI agent systems and machine learning models. Based in the NJ/NYC area, and working toward an online M.S. in Computer Science (AI) at Georgia Tech.
 
-[Portfolio](https://hasskhalid.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/hasskhalid)
+[LinkedIn](https://www.linkedin.com/in/hasskhalid)
 
 ## Impact
 
@@ -15,11 +15,10 @@ Data Scientist III at Verizon, building production AI agent systems and machine 
 
 ## Featured projects
 
-- **[Portfolio site](https://hasskhalid.github.io/portfolio/)** ([source](https://github.com/hasskhalid/portfolio)): career timeline, the AI agents and apps I've built, and my resume.
 - **ARC-AGI visual reasoning agent** (Georgia Tech, Knowledge-Based AI, Fall 2026): a custom agent that solved **92 of 96** puzzles on the final hidden test set.
-- **Trippy**: a travel agent that builds structured trip plans, trackers, and guides. [Sample Paris plan](https://hasskhalid.github.io/portfolio/trippy-paris.pdf)
+- **Trippy**: a travel agent that builds structured trip plans, trackers, and guides.
 - **fit.ty**: a workout app powered by Fitty, an agent I built as my coach, with guided workouts, smart progression, and weekly reviews.
-- **Content app powered by Stoody**: an agent that helps me plan and make content for my [hass.vibes](https://hasskhalid.github.io/portfolio/) gaming and tech channel and keeps everything organized.
+- **Content app powered by Stoody**: an agent that helps me plan and make content for my hass.vibes gaming and tech channel and keeps everything organized.
 - **[DSA to LeetCode](https://github.com/hasskhalid/dsa-to-leetcode-2025)**: my Python study guide for data structures and algorithms, with LeetCode practice.
 
 ## Experience
@@ -44,5 +43,4 @@ Data Scientist III at Verizon, building production AI agent systems and machine 
 
 ## Links
 
-- Portfolio: https://hasskhalid.github.io/portfolio/
 - LinkedIn: https://www.linkedin.com/in/hasskhalid
