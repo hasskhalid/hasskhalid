@@ -1,33 +1,48 @@
-<h1 align="center">Hi 👋, I'm Hassan</h1>
-<h3 align="center">A Data Scientist trying to become a Software Engineer</h3>
+# Hassan Khalid
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=hasskhalid" alt="hasskhalid" /></a> </p>
+**Forward Deployed Engineer · AI/ML Engineer · Applied AI**
 
-- 🔭 I’m currently studying [CS50x 2025](https://cs50.harvard.edu/x/)
+Data Scientist III at Verizon, building production AI agent systems and machine learning models. Based in the NJ/NYC area, and working toward an online M.S. in Computer Science (AI) at Georgia Tech.
 
-- 🌱 I’m currently learning **Data Structures & Algorithms**
+[Portfolio](https://hasskhalid.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/hasskhalid)
 
-- 👯 I’m looking to collaborate on **Leetcode Walkthroughs**
+## Impact
 
-- 🤝 I’m looking for help with **Coding Interviews**
+- **$1.5M/month EBITDA saved** by a credit policy AI agent system I built on GCP at Verizon. It compares policies, answers stakeholder what-if questions, and drafts new policies from fresh financial data and a margin goal.
+- **Policy reviews moved from every 6–9 months to monthly** with a monitoring agent that checks live policies and flags problems early. A policy codebase I built made updates **50% faster**.
+- **$500K+/yr less churn exposure** from a customer lifetime value (LTV) model at Verizon.
+- **$2M yearly sales lift** from a LightGBM model at Mars that decoded retailer search ranking. A Nixtla Auto ARIMA forecasting pipeline cut runtime from **2+ hours to under 30 seconds** across 300+ products, and a React insights app saves **$500K/yr**.
 
-- 👨‍💻 All of my projects are available at [https://github.com/hasskhalid](https://github.com/hasskhalid)
+## Featured projects
 
-- 💬 Ask me about **react, Next, python libraries, javascript, AI/LLM's**
+- **[Portfolio site](https://hasskhalid.github.io/portfolio/)** ([source](https://github.com/hasskhalid/portfolio)): career timeline, the AI agents and apps I've built, and my resume.
+- **ARC-AGI visual reasoning agent** (Georgia Tech, Knowledge-Based AI, Fall 2026): a custom agent that solved **92 of 96** puzzles on the final hidden test set.
+- **Trippy**: a travel agent that builds structured trip plans, trackers, and guides. [Sample Paris plan](https://hasskhalid.github.io/portfolio/trippy-paris.pdf)
+- **fit.ty**: a workout app powered by Fitty, an agent I built as my coach, with guided workouts, smart progression, and weekly reviews.
+- **Content app powered by Stoody**: an agent that helps me plan and make content for my [hass.vibes](https://hasskhalid.github.io/portfolio/) gaming and tech channel and keeps everything organized.
+- **[DSA to LeetCode](https://github.com/hasskhalid/dsa-to-leetcode-2025)**: my Python study guide for data structures and algorithms, with LeetCode practice.
 
-- 📫 How to reach me **hassan.khalid.99@outlook.com**
+## Experience
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1YtyBE2ZYwK7mvg1gXE3H2jHdL0bNsyWY/view?usp=share_link](https://drive.google.com/file/d/1YtyBE2ZYwK7mvg1gXE3H2jHdL0bNsyWY/view?usp=share_link)
+| Role | Company | When |
+|---|---|---|
+| Data Scientist III | Verizon, Basking Ridge, NJ | May 2025 – present |
+| Data Scientist I, then Marketing Data Scientist I | Mars, Newark, NJ | May 2022 – May 2025 |
 
-- ⚡ Fun fact **I love playing games with puzzles!**
+## Education
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/hasskhalid" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hasskhalid" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/hasskhalid" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="hasskhalid" height="30" width="40" /></a>
-</p>
+- **Georgia Tech**: online M.S. in Computer Science, AI specialization (Aug 2026 – expected May 2028)
+- **NJIT**: B.S. in Information Technology (2022)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## Tech stack
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hasskhalid&show_icons=true&locale=en" alt="hasskhalid" /></p>
+- **Languages:** Python, SQL, JavaScript
+- **AI and agents:** LLM agents, agent skills and guardrails, agent evaluation
+- **Machine learning:** LightGBM, XGBoost, scikit-learn, PyTorch, TensorFlow, Nixtla, Optuna
+- **Data and cloud:** GCP (BigQuery), PySpark, Databricks, Azure ML
+- **Web:** React, Streamlit
+
+## Links
+
+- Portfolio: https://hasskhalid.github.io/portfolio/
+- LinkedIn: https://www.linkedin.com/in/hasskhalid
