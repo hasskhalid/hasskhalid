@@ -4,7 +4,7 @@
 
 Data Scientist III at Verizon, building production AI agent systems and machine learning models. Based in the NJ/NYC area, and working toward an online M.S. in Computer Science (AI) at Georgia Tech.
 
-[LinkedIn](https://www.linkedin.com/in/hasskhalid)
+[Portfolio](https://hasskhalid-portfolio.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/hasskhalid)
 
 ## Impact
 
@@ -15,6 +15,7 @@ Data Scientist III at Verizon, building production AI agent systems and machine 
 
 ## Featured projects
 
+- **[Portfolio site](https://hasskhalid-portfolio.pages.dev/)**: career timeline, the AI agents and apps I've built, and my resume.
 - **ARC-AGI visual reasoning agent** (Georgia Tech, Knowledge-Based AI, Fall 2026): a custom agent that solved **92 of 96** puzzles on the final hidden test set.
 - **Trippy**: a travel agent that builds structured trip plans, trackers, and guides.
 - **fit.ty**: a workout app powered by Fitty, an agent I built as my coach, with guided workouts, smart progression, and weekly reviews.
@@ -43,4 +44,5 @@ Data Scientist III at Verizon, building production AI agent systems and machine 
 
 ## Links
 
+- Portfolio: https://hasskhalid-portfolio.pages.dev/
 - LinkedIn: https://www.linkedin.com/in/hasskhalid
