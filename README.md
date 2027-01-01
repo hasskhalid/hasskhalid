@@ -27,7 +27,7 @@ Data Scientist III at Verizon, building production AI agent systems and machine 
 | Role | Company | When |
 |---|---|---|
 | Data Scientist III | Verizon, Basking Ridge, NJ | May 2025 – present |
-| Data Scientist I, then Marketing Data Scientist I | Mars, Newark, NJ | May 2022 – May 2025 |
+| Marketing Data Scientist I, then Data Scientist I | Mars, Newark, NJ | May 2022 – May 2025 |
 
 ## Education
 
